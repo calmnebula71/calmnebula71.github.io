@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红挑ht91vip_红挑体育资讯平台_红挑赛事与专题</title>
+<meta name="description" content="红挑ht91vip是面向中文用户的体育赛事资讯平台，提供红挑赛事速递、红挑数据解读、红挑专题策划与红挑会员服务，帮助用户快速掌握赛场动态与深度内容。">
+<meta name="keywords" content="红挑ht91vip,红挑,红挑体育,红挑赛事,红挑资讯">
+<link rel="canonical" href="https://www.hongtiao.example/">
+<meta property="og:title" content="红挑ht91vip_红挑体育资讯平台_红挑赛事与专题">
+<meta property="og:description" content="红挑ht91vip提供体育赛事速递、数据解读与专题策划，服务中文体育爱好者。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c8322f;
+  --brand-dark:#9c1f1d;
+  --brand-soft:#fdeceb;
+  --ink:#1e222a;
+  --ink-2:#454b59;
+  --ink-3:#6c7382;
+  --line:#e3e6ed;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#0f766e;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,32,48,.08);
+  --shadow-hover:0 14px 34px rgba(24,32,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#e2604a);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(200,50,47,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  width:42px;height:42px;border-radius:11px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:19px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(200,50,47,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#f3f5fa 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(to top,rgba(247,248,251,1),rgba(247,248,251,0));
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.9rem;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.34rem .78rem;border-radius:999px;
+  border:1px solid rgba(200,50,47,.22);margin-bottom:1rem;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.8);}}
+.hero h1{
+  font-size:clamp(1.72rem,3.6vw,2.75rem);
+  letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:1.02rem;color:var(--ink-2);max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#dd5a41);color:#fff;box-shadow:0 8px 20px rgba(200,50,47,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(200,50,47,.36);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:rgba(200,50,47,.3);}
+.btn-ghost:hover{background:var(--brand-soft);}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.5vw,1.95rem);}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+
+/* news grid */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:rgba(200,50,47,.4);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(200,50,47,.28);}
+.card-img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#eef0f5;}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.16rem .58rem;border-radius:6px;margin-bottom:.6rem;
+}
+.card h3{font-size:1.05rem;margin-bottom:.5rem;}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-3);}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.32rem;
+  background:#f3f5f9;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .68rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:rgba(200,50,47,.4);}
+.like-btn.liked{background:var(--brand-soft);border-color:rgba(200,50,47,.45);color:var(--brand-dark);font-weight:700;}
+
+/* search */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-bar input{
+  flex:1 1 16rem;min-width:0;padding:.72rem 1rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,50,47,.14);}
+.empty-tip{color:var(--ink-3);font-size:.9rem;padding:.7rem 0;display:none;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature-list li{
+  display:flex;gap:.8rem;padding:.7rem 0;border-bottom:1px dashed var(--line);
+}
+.feature-list li:last-child{border-bottom:none;}
+.feature-list .num{
+  flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-size:.82rem;font-weight:800;
+}
+.feature-list b{display:block;font-size:.96rem;}
+.feature-list span{font-size:.88rem;color:var(--ink-2);}
+
+/* program cards */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.prog{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:transform .22s,box-shadow .22s;position:relative;
+}
+.prog:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.prog .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  font-size:1.15rem;margin-bottom:.85rem;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);
+  border:1px solid rgba(200,50,47,.2);
+}
+.prog h3{font-size:1rem;margin-bottom:.45rem;}
+.prog p{font-size:.88rem;color:var(--ink-2);margin-bottom:.9rem;}
+.prog .price{font-weight:800;color:var(--brand-dark);font-size:.95rem;}
+.fav-btn{
+  position:absolute;top:.9rem;right:.9rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  width:32px;height:32px;display:grid;place-items:center;cursor:pointer;
+  color:var(--ink-3);font-size:.9rem;transition:.2s;
+}
+.fav-btn:hover{border-color:rgba(200,50,47,.45);color:var(--brand);}
+.fav-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* timeline / insights */
+.insights{display:grid;gap:1rem;}
+.insight{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  transition:box-shadow .22s;
+}
+.insight:hover{box-shadow:var(--shadow);}
+.insight .date{
+  text-align:center;padding:.35rem .7rem;border-radius:10px;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;font-size:.82rem;line-height:1.35;height:fit-content;
+}
+.insight h3{font-size:1rem;margin-bottom:.35rem;}
+.insight p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;transition:border-color .2s;
+}
+.faq-item.open{border-color:rgba(200,50,47,.35);box-shadow:0 6px 18px rgba(24,32,48,.06);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.8rem;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";margin-left:auto;font-size:1.15rem;color:var(--brand);font-weight:800;
+  transition:transform .22s;flex:0 0 auto;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* subscribe */
+.cta{
+  background:linear-gradient(135deg,#9c1f1d,#c8322f 55%,#e2604a);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(156,31,29,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.88);max-width:40rem;margin:0 auto 1.5rem;}
+.cta-form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;}
+.cta-form input{
+  flex:0 1 20rem;min-width:0;padding:.82rem 1.1rem;border-radius:11px;
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);
+  color:#fff;font-size:.94rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.72);}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22);}
+.cta-form button{
+  padding:.82rem 1.7rem;border-radius:11px;border:none;cursor:pointer;
+  background:#fff;color:var(--brand-dark);font-weight:800;font-size:.94rem;font-family:inherit;
+  transition:transform .18s;
+}
+.cta-form button:hover{transform:translateY(-2px);}
+.cta-tip{min-height:1.4rem;margin-top:.9rem;font-size:.86rem;color:#ffe6e2;}
+
+/* footer */
+.site-footer{background:#161a21;color:#c2c8d4;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+.site-footer a{color:#c2c8d4;font-size:.88rem;display:inline-block;padding:.22rem 0;transition:color .2s;}
+.site-footer a:hover{color:#ff9f92;}
+.site-footer p{font-size:.88rem;color:#98a0af;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#8a92a2;
+}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1e222a;color:#fff;padding:.68rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+  color:var(--brand-dark);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-soft);}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem 1.25rem 1rem;display:none;
+    box-shadow:0 12px 26px rgba(24,32,48,.1);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.72rem .4rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .nav a:last-child{border-bottom:none;}
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;gap:1.8rem;}
+  .hero-art{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .split .split-art{order:-1;}
+  .grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .stats{gap:1.1rem;}
+  .stat b{font-size:1.28rem;}
+  .cta{padding:2rem 1.2rem;}
+  .insight{grid-template-columns:1fr;}
+  .insight .date{width:fit-content;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem;}
+  .hotkey{display:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="红挑ht91vip 首页">
+      <span class="mark" aria-hidden="true">红</span>
+      红挑ht91vip
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#news">赛事速递</a>
+      <a href="#data">数据解读</a>
+      <a href="#program">会员方案</a>
+      <a href="#insight">专题观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>赛事实时同步 · 更新于 2026 年 12 月</span>
+        <h1>红挑ht91vip，把每一场<em>红挑赛事</em>讲清楚</h1>
+        <p class="hero-lead">红挑ht91vip是一个专注中文体育内容的资讯平台。我们用赛事速递、数据解读与专题观察三条主线，把分散的比分、名单、战术变化和现场氛围整理成可以读懂、可以回看、可以讨论的内容，让关注红挑体育的用户在几分钟内掌握全局。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览今日速递</a>
+          <a class="btn btn-ghost" href="#data">查看数据解读</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>年度专题策划</span></div>
+          <div class="stat"><b>380+</b><span>赛季内容条目</span></div>
+          <div class="stat"><b>24h</b><span>关键场次跟踪</span></div>
+          <div class="stat"><b>6</b><span>常设观察栏目</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=70" alt="红挑ht91vip 体育赛事现场，运动员在跑道与看台之间奔跑" width="1200" height="825" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Match Feed</div>
+        <h2 id="news-title">红挑赛事速递：今天值得看的内容</h2>
+        <p>按赛事类型筛选，快速定位你关心的红挑资讯。每一条内容都在发布前完成事实核对，并在赛后补充关键节点回顾。</p>
+      </div>
+
+      <div class="search-bar" role="search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索红挑资讯</label>
+        <input id="siteSearch" type="search" placeholder="输入关键词，例如：红挑、跑动、战术、青训" autocomplete="off">
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="赛事类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="match" role="tab" aria-selected="false">赛事实况</button>
+        <button class="chip" data-filter="tactics" role="tab" aria-selected="false">战术拆解</button>
+        <button class="chip" data-filter="youth" role="tab" aria-selected="false">青训观察</button>
+        <button class="chip" data-filter="people" role="tab" aria-selected="false">人物故事</button>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换一个关键词试试，或点击“全部”查看完整列表。</p>
+
+      <div class="grid-3" id="newsGrid">
+
+        <article class="card" data-cat="match" data-words="红挑 赛事 实况 收官 主场">
+          <img class="card-img" src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=70" alt="红挑ht91vip 收录的足球赛事实况画面，看台上观众为球队助威" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">赛事实况</span>
+            <h3>红挑联赛收官轮：主场优势与体能临界点同样清晰</h3>
+            <p>本轮红挑赛事进入收官阶段，主队在最后二十分钟的压迫强度明显下降，边路回追距离缩短了近三成，替补席的换人节奏成为比分能否守住的胜负手。</p>
+            <div class="card-meta">
+              <span>2026-12-02</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇赛事速递"><span aria-hidden="true">👍</span><span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tactics" data-words="红挑 战术 三中卫 定位球 拆解">
+          <img class="card-img" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="战术板与球场线条，用于红挑ht91vip 战术拆解栏目配图" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">战术拆解</span>
+            <h3>三中卫体系下的推进路线：为什么红挑球队偏爱边中结合</h3>
+            <p>站位图上的两个翼卫被要求同时承担推进与回收，中路留给双后腰做二次组织。这种结构在对手高压时更容易被逼向边线，但一旦第一脚斜长传成功，就能直接穿透两线之间的空档。</p>
+            <div class="card-meta">
+              <span>2026-12-01</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇战术拆解"><span aria-hidden="true">👍</span><span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-words="红挑 青训 梯队 少年 训练">
+          <img class="card-img" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="青少年在室外场地进行体能训练，红挑ht91vip 青训观察栏目实拍" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">青训观察</span>
+            <h3>从兴趣班到梯队：一条被忽略的十年成长曲线</h3>
+            <p>红挑青训观察组跟踪了三个年龄组的成长数据，发现十四岁前后的训练内容差异，往往决定了一名球员能否顺利进入更高一级的竞赛体系。</p>
+            <div class="card-meta">
+              <span>2026-11-30</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇青训观察"><span aria-hidden="true">👍</span><span class="cnt">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="people" data-words="红挑 人物 教练 故事 更衣室">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="教练在场边指挥，红挑ht91vip 人物故事栏目配图" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人物故事</span>
+            <h3>更衣室里的十分钟：一位助理教练的临场沟通术</h3>
+            <p>中场休息只有十多分钟，如何在有限时间里传递最关键的信息，是教练组每天都在面对的功课。这位助理教练把沟通拆成三句话：先说事实，再说选择，最后给信心。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇人物故事"><span aria-hidden="true">👍</span><span class="cnt">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="match" data-words="红挑 赛事 客场 平局 排名">
+          <img class="card-img" src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=800&q=70" alt="红挑ht91vip 客场赛事看台与球场全景" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">赛事实况</span>
+            <h3>客场抢下一分：红挑球队的防守纪律赢在细节</h3>
+            <p>整场比赛客队的禁区前沿触球被限制在极低水平，中卫与后腰之间的横向平移始终保持稳定。这个平局并不华丽，却让排名卡位的主动权留在了自己手里。</p>
+            <div class="card-meta">
+              <span>2026-11-26</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇客场实况"><span aria-hidden="true">👍</span><span class="cnt">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tactics" data-words="红挑 战术 定位球 角球 数据">
+          <img class="card-img" src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=800&q=70" alt="夜间球场灯光下的角球场景，用于红挑ht91vip 定位球数据解读" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">战术拆解</span>
+            <h3>定位球得分占比上升，红挑赛事正在进入细节时代</h3>
+            <p>本赛季红挑联赛中，约四分之一的进球来自前场定位球。掩护跑位、二点争夺与门前站位被逐帧分析，细节处理的质量开始直接体现在积分榜上。</p>
+            <div class="card-meta">
+              <span>2026-11-24</span>
+              <button class="like-btn" type="button" aria-label="点赞这篇定位球解读"><span aria-hidden="true">👍</span><span class="cnt">63</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1.2rem;">
+            <div class="kicker">Data Reading</div>
+            <h2 id="data-title">数据解读：把红挑赛事的变化讲成一句话</h2>
+            <p>数字本身不会说话，但组合起来就能讲清一场比赛。我们整理了四个长期跟踪的观察维度，帮助读者越过比分看到趋势。</p>
+          </div>
+          <ul class="feature-list">
+            <li>
+              <span class="num" aria-hidden="true">1</span>
+              <div><b>跑动强度与比赛节奏</b><span>将整场跑动距离拆成上下半场与最后十五分钟三个区间，观察体能曲线如何改变进攻选择。</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">2</span>
+              <div><b>推进效率与线路选择</b><span>比较中路渗透与边路传中的成功率，判断一支红挑球队在僵持阶段的破局能力。</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">3</span>
+              <div><b>防守转换的时间成本</b><span>从丢球到重新形成防守阵型，平均需要多少次触球，这决定了球队抵抗反击的能力。</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">4</span>
+              <div><b>轮换深度与赛季韧性</b><span>通过出场时间分布观察阵容厚度，避免把短期状态波动误读为长期趋势。</span></div>
+            </li>
+          </ul>
+        </div>
+        <div class="split-art">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1000&q=70" alt="红挑ht91vip 数据团队在屏幕前分析赛事跑动与战术数据" width="1000" height="667" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="program" aria-labelledby="program-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Membership</div>
+        <h2 id="program-title">红挑ht91vip 会员方案：按你的关注方式选择</h2>
+        <p>不同的读者有不同的关注节奏。我们提供四种服务方案，覆盖即时提醒、深度报告、历史回看与线下交流。点击卡片右上角的星标可以收藏你感兴趣的方案。</p>
+      </div>
+      <div class="grid-4">
+
+        <div class="prog">
+          <button class="fav-btn" type="button" aria-label="收藏红挑速报方案" aria-pressed="false">☆</button>
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>红挑速报</h3>
+          <p>关键场次开赛提醒、比分节点推送与赛后一句话总结，适合只想掌握结果的用户。</p>
+          <div class="price">基础版本 · 免费开放</div>
+        </div>
+
+        <div class="prog">
+          <button class="fav-btn" type="button" aria-label="收藏深度解读方案" aria-pressed="false">☆</button>
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>深度解读</h3>
+          <p>每轮提供战术动图、跑动热区与关键回合拆解，把一场红挑赛事还原成可复盘的文本。</p>
+          <div class="price">月度订阅 · 已上线</div>
+        </div>
+
+        <div class="prog">
+          <button class="fav-btn" type="button" aria-label="收藏历史回看方案" aria-pressed="false">☆</button>
+          <div class="ico" aria-hidden="true">🎞️</div>
+          <h3>历史回看</h3>
+          <p>按月归档经典对决与人物访谈，支持按球队、赛季、关键词检索，方便长期查阅。</p>
+          <div class="price">季度订阅 · 已上线</div>
+        </div>
+
+        <div class="prog">
+          <button class="fav-btn" type="button" aria-label="收藏共创社群方案" aria-pressed="false">☆</button>
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>共创社群</h3>
+          <p>参与选题投票与线下观赛沙龙，与编辑团队直接交流，把你想看的内容变成栏目的下一期。</p>
+          <div class="price">年度邀请制 · 限量开放</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Weekly Brief</div>
+        <h2 id="insight-title">专题观察：本周红挑内容精选</h2>
+        <p>编辑组每周整理三条值得细读的观察记录，既关注赛场，也关注赛场之外的组织与人群。</p>
+      </div>
+      <div class="insights">
+        <article class="insight">
+          <div class="date">12月<br>03</div>
+          <div>
+            <h3>冬季赛程密集期，轮换策略比状态更重要</h3>
+            <p>密集赛程中，红挑球队的体能分配从“拼一场”转向“算七场”。我们把连续四周的出场时间做成对照，发现主动降低核心球员单场时间，能在后续比赛中获得更稳定的强度输出。这一思路同样适用于业余联赛的组织者。</p>
+          </div>
+        </article>
+        <article class="insight">
+          <div class="date">11月<br>29</div>
+          <div>
+            <h3>看台文化正在被重新定义</h3>
+            <p>越来越多的红挑赛事现场开始出现家庭观众与青少年观赛团。观众结构的变化，让助威方式和场馆服务随之调整：更友好的指引、更清晰的解说、更短的排队时间，成为新的评价标准。</p>
+          </div>
+        </article>
+        <article class="insight">
+          <div class="date">11月<br>25</div>
+          <div>
+            <h3>内容可信度来自可验证的细节</h3>
+            <p>红挑ht91vip 的编辑流程里，每篇稿件都要标注信息来源类型与发布时间。对于存在争议的判罚或转会消息，我们保留不同立场的表述，而不是给出单一结论，让读者自行判断。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于红挑ht91vip 的内容机制、更新频率与使用方式，这里列出最常被问到的几点。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">红挑ht91vip 的内容多久更新一次？</button>
+          <div class="faq-a"><p>常规赛事日当天，赛事实况栏目会在比赛结束后一小时内更新关键节点总结；战术拆解与数据解读通常在赛后二十四小时内发布。专题观察按周更新，通常安排在周一或周二。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的“红挑”具体指什么？</button>
+          <div class="faq-a"><p>“红挑”是本站内容体系的统称，代表我们重点跟踪的赛事、球队与人物集合。所有红挑相关内容都遵循同一套采编标准，因此读者可以按同一预期阅读不同栏目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏我感兴趣的会员方案？</button>
+          <div class="faq-a"><p>在会员方案区，点击每张卡片右上角的星标即可切换收藏状态，再次点击取消。收藏状态会在当前浏览会话内保留，方便你对比不同方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">文章里的数据和观点会更新吗？</button>
+          <div class="faq-a"><p>会。涉及排名、跑动与效率类数据的内容，我们会在赛季节点统一回看并补充说明。若原文结论因数据修正而变化，页面底部会保留修订记录，注明调整原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">订阅红挑ht91vip 每周简报</h2>
+        <p>每周一封邮件，汇总红挑赛事的关键起伏、专家视角的战术拆解与下期选题预告。我们不发营销内容，只保留你真正会打开的部分。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button type="submit">立即订阅</button>
+        </form>
+        <div class="cta-tip" id="subTip" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>红挑ht91vip</h4>
+        <p>专注中文体育内容的生产与整理，用赛事速递、数据解读和专题观察三条主线，连接赛场与观众。我们相信，好的体育内容应该让人看得明白、记得住、愿意再聊下去。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#news">红挑赛事速递</a></li>
+          <li><a href="#data">红挑数据解读</a></li>
+          <li><a href="#program">红挑会员方案</a></li>
+          <li><a href="#insight">红挑专题观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">周报订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news">搜索红挑资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#data">采编标准说明</a></li>
+          <li><a href="#insight">编辑组观察</a></li>
+          <li><a href="#join">合作与投稿</a></li>
+          <li><a href="#faq">内容修订记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红挑ht91vip · 红挑体育内容平台</span>
+      <span>内容更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红挑ht91vip",
+  "alternateName": "红挑体育资讯平台",
+  "url": "https://www.hongtiao.example/",
+  "description": "红挑ht91vip是面向中文用户的体育赛事资讯平台，提供红挑赛事速递、红挑数据解读、红挑专题策划与红挑会员服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红挑ht91vip",
+    "url": "https://www.hongtiao.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hongtiao.example/#news?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+    mainNav.classList.toggle('open', !open);
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var liked = btn.classList.toggle('liked');
+      cnt.textContent = (parseInt(cnt.textContent, 10) + (liked ? 1 : -1));
+      showToast(liked ? '已点赞这条红挑内容' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已收藏该会员方案' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + card.dataset.words).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 140);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        document.querySelectorAll('.faq-item.open').forEach(function(o){
+          o.classList.remove('open');
+          o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          o.querySelector('.faq-a').style.maxHeight = '0px';
+        });
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subTip = document.getElementById('subTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      subTip.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subTip.textContent = '订阅成功，每周简报将发送到 ' + v + '。';
+    subEmail.value = '';
+    showToast('订阅已提交，感谢关注红挑ht91vip');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
